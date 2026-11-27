@@ -122,3 +122,56 @@
   }
 }
 
+
+/* AVESON COMPANY animated brand */
+.site-header .brand {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 7px;
+  white-space: nowrap;
+  text-decoration: none;
+  font-weight: 800;
+  letter-spacing: 0.5px;
+}
+
+.site-header .brand-aveson {
+  font-size: 25px;
+  font-weight: 900;
+  background: linear-gradient(
+    100deg,
+    #55aaff,
+    #ffffff,
+    #1683ff,
+    #55aaff
+  );
+  background-size: 250% auto;
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+  animation: avesonShine 5s linear infinite;
+  filter: drop-shadow(0 0 7px rgba(35, 135, 255, 0.35));
+}
+
+.site-header .brand-company {
+  color: #dce9fa;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 2px;
+}
+
+@keyframes avesonShine {
+  to {
+    background-position: 250% center;
+  }
+}
+
+@media (max-width: 760px) {
+  .site-header .brand-aveson {
+    font-size: 22px;
+  }
+
+  .site-header .brand-company {
+    font-size: 11px;
+    letter-spacing: 1.5px;
+  }
+}
