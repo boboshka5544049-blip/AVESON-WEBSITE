@@ -1,0 +1,49 @@
+
+export function getDownloadUrl(app) {
+  if (!app || !app.downloadUrl) {
+    return null;
+  }
+
+  return app.downloadUrl;
+}
+
+export function startDownload(app) {
+  const url = getDownloadUrl(app);
+
+  if (!url) {
+    return {
+      success: false,
+      message: "Download link is not available."
+    };
+  }
+
+  const link = document.createElement("a");
+  link.href = url;
+  link.download = "";
+  link.rel = "noopener";
+  document.body.appendChild(link);
+  link.click();
+  link.remove();
+
+  return {
+    success: true,
+    message: "Download started."
+  };
+}
+
+export function initializeDownloadButtons(apps) {
+  document.querySelectorAll("[data-download-id]").forEach(button => {
+    button.addEventListener("click", () => {
+      const app = apps.find(
+        item => item.id === button.dataset.downloadId
+      );
+
+      const result = startDownload(app);
+
+      if (!result.success) {
+        alert(result.message);
+      }
+    });
+  });
+}
+

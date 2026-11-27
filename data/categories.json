@@ -1,0 +1,29 @@
+{
+  "categories": [
+    {
+      "id": "music",
+      "name": "Music & Audio"
+    },
+    {
+      "id": "tools",
+      "name": "Tools"
+    },
+    {
+      "id": "media",
+      "name": "Media"
+    },
+    {
+      "id": "games",
+      "name": "Games"
+    },
+    {
+      "id": "design",
+      "name": "Design"
+    },
+    {
+      "id": "productivity",
+      "name": "Productivity"
+    }
+  ]
+}
+

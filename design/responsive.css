@@ -1,0 +1,73 @@
+/* TABLET */
+@media (max-width: 1024px) {
+  .container {
+    width: calc(100% - 32px);
+  }
+
+  .app-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+/* MOBILE */
+@media (max-width: 760px) {
+  body {
+    font-size: 14px;
+  }
+
+  .container {
+    width: calc(100% - 28px);
+  }
+
+  .app-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  .topbar-inner {
+    padding: 10px 14px;
+  }
+
+  .platform-nav {
+    gap: 5px;
+  }
+
+  .platform-nav a {
+    padding: 8px 9px;
+    font-size: 12px;
+  }
+
+  .app-card {
+    padding: 12px;
+  }
+
+  .app-icon {
+    width: 54px;
+    height: 54px;
+  }
+
+  h1 {
+    font-size: 28px;
+  }
+
+  h2 {
+    font-size: 22px;
+  }
+}
+
+/* SMALL MOBILE */
+@media (max-width: 380px) {
+  .container {
+    width: calc(100% - 20px);
+  }
+
+  .platform-nav a {
+    padding: 7px 6px;
+    font-size: 11px;
+  }
+
+  .app-card {
+    padding: 10px;
+  }
+}
+

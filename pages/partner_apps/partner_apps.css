@@ -1,0 +1,30 @@
+.partner-page {
+  min-height: 60vh;
+}
+
+.partner-page .page-heading {
+  padding: 42px 0 30px;
+}
+
+.partner-page .page-heading h1 {
+  margin: 14px 0 10px;
+  font-size: clamp(30px, 4vw, 42px);
+}
+
+.partner-page .page-heading p {
+  max-width: 600px;
+  color: var(--text-secondary);
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+.partner-page .section {
+  margin-bottom: 48px;
+}
+
+@media (max-width: 600px) {
+  .partner-page .page-heading {
+    padding: 30px 0 22px;
+  }
+}
+

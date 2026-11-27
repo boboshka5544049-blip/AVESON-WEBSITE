@@ -1,0 +1,124 @@
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background: rgba(15, 27, 48, 0.97);
+  border-bottom: 1px solid var(--border);
+  backdrop-filter: blur(14px);
+}
+
+.site-header .topbar-inner {
+  max-width: 1120px;
+  margin: auto;
+  padding: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.main-navigation,
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.main-navigation a {
+  color: var(--text-secondary);
+  font-size: 14px;
+  font-weight: 600;
+  transition: 0.2s;
+}
+
+.main-navigation a:hover {
+  color: var(--accent-light);
+}
+
+.header-actions select {
+  background: transparent;
+  border: 0;
+  color: var(--text);
+  padding: 8px;
+  outline: none;
+  cursor: pointer;
+}
+
+.header-actions select option {
+  background: var(--card);
+  color: var(--text);
+}
+
+.menu-button {
+  display: none;
+  background: var(--card);
+  border: 1px solid var(--border);
+  color: var(--text);
+  padding: 9px 12px;
+  border-radius: 10px;
+}
+
+.header-search {
+  width: min(550px, calc(100% - 28px));
+  margin: 20px auto 16px;
+}
+
+.header-search .search-box {
+  height: 46px;
+  border-radius: 12px;
+}
+
+.platform-filters {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  width: max-content;
+  max-width: calc(100% - 24px);
+  margin: 0 auto 20px;
+  overflow-x: auto;
+  scrollbar-width: none;
+  padding-bottom: 2px;
+}
+
+.platform-filters::-webkit-scrollbar {
+  display: none;
+}
+
+.platform-filters .category-item {
+  flex-shrink: 0;
+  white-space: nowrap;
+}
+
+@media (max-width: 760px) {
+  .site-header .topbar-inner {
+    padding: 12px 14px;
+    flex-wrap: wrap;
+  }
+
+  .main-navigation {
+    order: 3;
+    width: 100%;
+    justify-content: space-between;
+    gap: 8px;
+  }
+
+  .main-navigation a {
+    font-size: 12px;
+  }
+
+  .menu-button {
+    display: block;
+  }
+
+  .header-search {
+    margin-top: 14px;
+  }
+
+  .platform-filters {
+    justify-content: flex-start;
+    margin-left: 14px;
+    margin-right: 14px;
+  }
+}
+
