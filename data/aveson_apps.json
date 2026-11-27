@@ -1,4 +1,15 @@
 {
-  "apps": []
+  "apps": [
+    {
+      "id": "aveson-music-player",
+      "name": "AVESON MUSIC PLAYER",
+      "description": "An Android music player by AVESON. The app is currently in testing.",
+      "category": "music",
+      "platforms": [
+        "android"
+      ],
+      "status": "In testing",
+      "featured": true
+    }
+  ]
 }
-

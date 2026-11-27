@@ -1,6 +1,6 @@
 export const APP_SETTINGS = {
-  name: "AVESON",
-  fullName: "AVESON SOFTWARE PLATFORM",
+  name: "AVESON COMPANY",
+  fullName: "AVESON COMPANY",
   version: "1.0.0",
 
   defaultLanguage: "en",

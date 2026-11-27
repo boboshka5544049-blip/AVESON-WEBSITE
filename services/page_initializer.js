@@ -1,4 +1,3 @@
-
 import { getAvesonApps, getPartnerApps } from "./app_service.js";
 import { renderApps } from "./app_render_service.js";
 import { initializeSearch } from "./search_controller.js";
@@ -12,16 +11,13 @@ import { loadAppDetails } from "./app_details_service.js";
 export function initializePageFeatures() {
   const avesonApps = getAvesonApps();
   const partnerApps = getPartnerApps();
-
   renderApps(avesonApps, "featuredApps");
-  renderApps(avesonApps, "topDownloads");
-  renderApps(avesonApps, "newReleases");
-  renderApps(avesonApps, "androidApps");
-  renderApps(avesonApps, "computerApps");
-
   renderApps(partnerApps, "partnerApps");
   renderApps(partnerApps, "featuredPartnerApps");
-
+  renderApps(avesonApps, "androidApps");
+  renderApps(avesonApps.filter(app => (app.platforms || []).some(p => ["windows","macos","linux"].includes(String(p).toLowerCase()))), "computerApps");
+  const count = document.getElementById("appsCount");
+  if (count) count.textContent = `${avesonApps.length} ${avesonApps.length === 1 ? "app" : "apps"}`;
   initializeSearch();
   initializePlatformFilters();
   initializeSystemFilters();
@@ -30,4 +26,3 @@ export function initializePageFeatures() {
   initializeTranslations();
   loadAppDetails();
 }
-

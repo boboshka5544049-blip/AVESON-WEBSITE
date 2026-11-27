@@ -1,40 +1,52 @@
-<main class="home-page">
+<main class="home-page apps-page">
   <section class="hero-section">
     <div class="hero-content">
-      <span class="hero-label">AVESON SOFTWARE PLATFORM</span>
-      <h1>Discover Apps.<br>Explore More.</h1>
-      <p>
-        Discover software and applications for all your devices
-        in one place.
-      </p>
-      <a href="#featured-apps" class="btn btn-primary">
-        Explore Apps
-      </a>
+      <span class="hero-label">AVESON COMPANY · OFFICIAL APPS</span>
+      <h1>All Your Apps.<br>One Place.</h1>
+      <p>Explore applications and software developed by AVESON for your devices.</p>
+      <a href="#apps-catalog" class="btn btn-primary">Explore Apps</a>
     </div>
   </section>
 
-  <section class="section" id="featured-apps">
+  <section class="section" id="apps-catalog">
     <div class="section-header">
-      <h2 class="section-title">Featured Apps</h2>
-      <a href="/android" class="section-link">See All</a>
+      <h2 class="section-title">AVESON APPS</h2>
+      <span class="section-link" id="appsCount">0 apps</span>
     </div>
-    <div class="app-grid" id="featuredApps"></div>
+
+    <div class="catalog-tools">
+      <label class="search-box" for="appSearch">
+        <span aria-hidden="true">⌕</span>
+        <input type="search" id="appSearch" placeholder="Search AVESON apps..." autocomplete="off">
+      </label>
+      <div class="platform-filters catalog-filters" aria-label="Filter apps by platform">
+        <button class="category-item active" type="button" data-platform="all">ALL</button>
+        <button class="category-item" type="button" data-platform="android">ANDROID</button>
+        <button class="category-item" type="button" data-platform="ios">iOS</button>
+        <button class="category-item" type="button" data-platform="windows">WINDOWS</button>
+        <button class="category-item" type="button" data-platform="macos">macOS</button>
+        <button class="category-item" type="button" data-platform="linux">LINUX</button>
+        <button class="category-item" type="button" data-platform="web">WEB</button>
+      </div>
+      <div class="category-list" aria-label="Filter apps by category">
+        <button class="category-item active" type="button" data-category="all">ALL CATEGORIES</button>
+        <button class="category-item" type="button" data-category="music">MUSIC</button>
+        <button class="category-item" type="button" data-category="tools">TOOLS</button>
+        <button class="category-item" type="button" data-category="media">MEDIA</button>
+        <button class="category-item" type="button" data-category="productivity">PRODUCTIVITY</button>
+        <button class="category-item" type="button" data-category="design">DESIGN</button>
+        <button class="category-item" type="button" data-category="games">GAMES</button>
+      </div>
+    </div>
+    <div class="app-grid" id="featuredApps" aria-live="polite"></div>
   </section>
 
-  <section class="section" id="top-downloads">
+  <section class="section" id="partner-catalog">
     <div class="section-header">
-      <h2 class="section-title">Top Downloads</h2>
-      <a href="/android" class="section-link">See All</a>
+      <h2 class="section-title">PARTNER APPS</h2>
+      <span class="section-link">Independent developers</span>
     </div>
-    <div class="app-grid" id="topDownloads"></div>
-  </section>
-
-  <section class="section" id="new-releases">
-    <div class="section-header">
-      <h2 class="section-title">New Releases</h2>
-      <a href="/computer" class="section-link">See All</a>
-    </div>
-    <div class="app-grid" id="newReleases"></div>
+    <p class="catalog-note">Applications from AVESON partners will appear here when they are available.</p>
+    <div class="app-grid" id="featuredPartnerApps"></div>
   </section>
 </main>
-

@@ -1,13 +1,9 @@
 export const ROUTES = {
-  home: "/",
-  computer: "/computer",
-  android: "/android",
-  partnerApps: "/partner-apps",
-  appDetails: "/app",
-  about: "/about",
-  contact: "/contact",
-  privacy: "/privacy"
+  home: "#/apps",
+  apps: "#/apps",
+  computer: "#/computer",
+  android: "#/android",
+  partnerApps: "#/partner-apps",
+  appDetails: "#/app"
 };
-
 export default ROUTES;
-

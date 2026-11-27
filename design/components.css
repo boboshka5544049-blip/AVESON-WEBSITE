@@ -135,3 +135,16 @@
   color: var(--accent-light);
 }
 
+
+/* AVESON COMPANY app catalogue */
+.catalog-tools{display:flex;flex-direction:column;gap:16px;margin:22px 0 28px}
+.catalog-tools .search-box{display:flex;align-items:center;gap:12px;width:100%;padding:0 18px;min-height:54px;border:1px solid var(--border,#1e293b);border-radius:16px;background:var(--card,#0f1b30)}
+.catalog-tools .search-box input{flex:1;min-width:0;border:0;outline:0;background:transparent;color:inherit;font:inherit}
+.catalog-filters,.category-list{display:flex;gap:10px;overflow-x:auto;padding:3px 0 10px;scrollbar-width:thin}
+.catalog-filters .category-item,.category-list .category-item{white-space:nowrap;flex:0 0 auto}
+.empty-state{grid-column:1/-1;padding:34px 22px;text-align:center;border:1px dashed var(--border,#1e293b);border-radius:18px;background:rgba(15,27,48,.55)}
+.empty-state h3{margin:0 0 8px;color:var(--text,#f8fafc)}
+.empty-state p,.catalog-note{margin:0;color:var(--muted,#94a3b8);line-height:1.65}
+.app-card-actions{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:16px}
+.app-status{font-size:.85rem;color:var(--muted,#94a3b8);padding:9px 12px;border:1px solid var(--border,#1e293b);border-radius:10px}
+.load-error{padding:18px;color:#fca5a5}

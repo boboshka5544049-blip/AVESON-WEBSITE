@@ -1,55 +1,15 @@
 <header class="site-header">
   <div class="topbar-inner">
-
-    <!-- BRAND -->
-    <a href="/" class="brand">AVESON</a>
-
-    <!-- MAIN NAVIGATION -->
-    <nav class="main-navigation">
-      <a href="/computer">Computer</a>
-      <a href="/android">Android</a>
-      <a href="/partner-apps">Partner Apps</a>
+    <a href="#/apps" class="brand" aria-label="AVESON COMPANY home">AVESON COMPANY</a>
+    <nav class="main-navigation" aria-label="Main navigation">
+      <a href="#/apps" class="active">AVESON APPS</a>
+      <a href="#/apps#partner-catalog">PARTNER APPS</a>
     </nav>
-
-    <!-- LANGUAGE -->
     <div class="header-actions">
       <select id="languageSelect" aria-label="Language">
-        <option value="uz">UZ</option>
-        <option value="ru">RU</option>
-        <option value="en" selected>EN</option>
+        <option value="uz">UZ</option><option value="ru">RU</option><option value="en" selected>EN</option>
       </select>
-
-      <button
-        class="menu-button"
-        id="menuButton"
-        aria-label="Open menu"
-      >☰</button>
-    </div>
-
-  </div>
-
-  <!-- SEARCH -->
-  <div class="header-search">
-    <div class="search-box">
-      <span>⌕</span>
-      <input
-        type="search"
-        id="appSearch"
-        placeholder="Search apps, software, and platforms..."
-      >
+      <button class="menu-button" id="menuButton" type="button" aria-label="Open menu" aria-expanded="false">☰</button>
     </div>
   </div>
-
-  <!-- PLATFORM FILTERS -->
-  <nav class="platform-filters" aria-label="Platform filters">
-    <button class="category-item active" data-platform="all">ALL</button>
-    <button class="category-item" data-platform="android">ANDROID</button>
-    <button class="category-item" data-platform="ios">iOS</button>
-    <button class="category-item" data-platform="windows">WINDOWS</button>
-    <button class="category-item" data-platform="macos">macOS</button>
-    <button class="category-item" data-platform="linux">LINUX</button>
-    <button class="category-item" data-platform="web">WEB</button>
-  </nav>
-
 </header>
-
